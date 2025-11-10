@@ -1,0 +1,19 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+
+# STM32CubeIDE proje ayarları
+.settings/
+.project
+.cproject
+.mxproject
+
+# Derleyici tarafından üretilen diğer dosyalar
+*.o
+*.d
+*.su
+*.map
+*.list
+*.elf
+*.bin
+*.hex
